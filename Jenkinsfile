@@ -19,7 +19,7 @@ pipeline {
             steps {
                 echo "Compiling the Spring Boot application..."
 
-                bat """cd ${WORKSPACE}\\examkishor
+                bat """cd ${WORKSPACE}\\evaluation-master
                 mvn clean compile"""
             }
         }
@@ -27,7 +27,7 @@ pipeline {
         stage('Run Unit Tests') {
             steps {
                 echo "Running unit tests..."
-                 bat """cd ${WORKSPACE}\\examkishor
+                 bat """cd ${WORKSPACE}\\evaluation-master
                 mvn clean test"""
             }
         }
@@ -35,7 +35,7 @@ pipeline {
         stage('Jar File Creation') {
                     steps {
                         echo "Running unit tests...."
-                bat """cd ${WORKSPACE}\\examkishor
+                bat """cd ${WORKSPACE}\\evaluation-master
                 mvn package"""
                     }
                 }
@@ -43,7 +43,7 @@ pipeline {
                  stage('Sonar') {
                                     steps {
                                         echo "Running Sonar...."
-                                bat """cd ${WORKSPACE}\\examkishor
+                                bat """cd ${WORKSPACE}\\evaluation-master
                                 mvn sonar:sonar"""
                                     }
                                 }
