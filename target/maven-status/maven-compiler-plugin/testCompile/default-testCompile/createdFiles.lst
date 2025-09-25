@@ -1,0 +1,4 @@
+com\example\EvaluationApplicationTests.class
+com\example\service\UserServiceTest.class
+com\example\entity\UserTest.class
+com\example\controller\UserControllerTest.class
